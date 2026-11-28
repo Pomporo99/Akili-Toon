@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8ed">
+  <meta name="description" content="Donne vie à tes idées avec Akili Toon, l’atelier de dessins animés pour petits et grands créateurs.">
+  <title>Akili Toon — ton atelier d’animation</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Akili Toon, accueil">
+        <img src="/icon.svg" width="44" height="44" alt="">
+        <span>akili<span class="brand-accent">toon</span></span>
+      </a>
+      <div class="topbar-note"><span class="sparkle" aria-hidden="true">✦</span> Les idées prennent vie ici</div>
+      <button class="install-button" id="install-button" type="button" hidden>Installer l’app</button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> TON PETIT STUDIO CRÉATIF</p>
+          <h1 id="hero-title">Et si ton idée<br>devenait un <span>dessin animé&nbsp;?</span></h1>
+          <p class="hero-description">Une idée, quelques clics, et hop&nbsp;! Akili Toon t’aide à inventer une histoire et son storyboard.</p>
+          <div class="hero-badges"><span>✦ Facile à imaginer</span><span>☺ Fait pour rêver</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+          <div class="hill hill-back"></div><div class="hill hill-front"></div>
+          <div class="character"><div class="character-ear ear-left"></div><div class="character-ear ear-right"></div><div class="character-face"><i></i><i></i><b></b></div></div>
+          <span class="art-star star-one">✦</span><span class="art-star star-two">✧</span>
+          <div class="speech-bubble">Salut, créateur&nbsp;!</div>
+        </div>
+      </section>
+
+      <section class="studio" aria-label="Créer une histoire">
+        <div class="form-panel">
+          <div class="section-heading"><span class="step-number">01</span><div><h2>Raconte-nous ton idée</h2><p>Il n’y a pas de mauvaise idée. Laisse parler ton imagination&nbsp;!</p></div></div>
+          <form id="story-form">
+            <label class="field-label" for="idea">Mon idée d’histoire</label>
+            <textarea id="idea" name="idea" maxlength="2000" minlength="8" placeholder="Ex. Une petite tortue découvre une fusée dans son jardin et décide de rendre visite à la Lune…" required></textarea>
+            <div class="textarea-meta"><span>Tu peux aussi choisir une idée pour commencer&nbsp;:</span><span id="char-count">0 / 2 000</span></div>
+            <div class="idea-chips" aria-label="Idées de départ">
+              <button type="button" class="chip" data-idea="Un petit dragon qui a peur du noir devient le gardien des étoiles.">🐉 Le dragon des étoiles</button>
+              <button type="button" class="chip" data-idea="Deux amis très différents construisent une cabane volante pour explorer leur quartier.">☁️ La cabane volante</button>
+              <button type="button" class="chip" data-idea="Une pieuvre musicienne aide les animaux de la mer à retrouver le sourire.">🐙 Le concert sous la mer</button>
+            </div>
+            <div class="options-row">
+              <div class="option-field"><label class="field-label" for="style">Ambiance</label><select id="style" name="style"><option>Aventure</option><option>Drôle et rigolote</option><option>Magique et féerique</option><option>Amicale et réconfortante</option><option>Exploration et découverte</option></select></div>
+              <div class="option-field duration-field"><label class="field-label" for="duration">Durée</label><select id="duration" name="duration"><option value="1">1 minute</option><option value="2">2 minutes</option><option value="3">3 minutes</option><option value="5">5 minutes</option></select></div>
+            </div>
+            <button class="generate-button" id="generate-button" type="submit"><span class="button-icon" aria-hidden="true">✦</span><span id="button-label">Inventer mon dessin animé</span><span class="button-arrow" aria-hidden="true">→</span></button>
+            <p class="privacy-note"><span aria-hidden="true">🔒</span> Ton idée reste privée et n’est pas enregistrée sur le serveur.</p>
+          </form>
+        </div>
+
+        <section class="result-panel" id="result-panel" aria-labelledby="result-title" aria-live="polite">
+          <div class="section-heading result-heading"><span class="step-number step-two">02</span><div><h2 id="result-title">Ton histoire apparaît ici</h2><p>Ton scénario prêt à prendre vie.</p></div></div>
+          <div class="result-content" id="result-content">
+            <div class="empty-state"><div class="empty-illustration" aria-hidden="true"><span>✧</span><div class="film-frame"><b>▶</b></div><i>✦</i></div><h3>Le rideau va bientôt se lever&nbsp;!</h3><p>Décris ton idée puis appuie sur le bouton magique. Ton scénario apparaîtra ici.</p></div>
+          </div>
+          <div class="result-actions" id="result-actions" hidden><button type="button" class="action-button" id="copy-button">⧉ Copier</button><button type="button" class="action-button" id="download-button">↓ Télécharger</button></div>
+        </section>
+      </section>
+      <p class="footer-note">Fait avec <span aria-label="amour">♥</span> et beaucoup d’imagination · Akili Toon</p>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

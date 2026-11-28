@@ -1,0 +1,16 @@
+{
+  "id": "akili-toon",
+  "name": "Akili Toon — atelier d’animation",
+  "short_name": "Akili Toon",
+  "description": "Donne vie à tes idées de dessins animés.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff8ed",
+  "theme_color": "#fff8ed",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
